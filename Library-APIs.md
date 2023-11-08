@@ -17,5 +17,3 @@ Renderer::End();
 ```
 
 All render draw calls are stored in a mesh buffer and submitted all at once with _Renderer::Render()_. **(Note: Called internally at the end of the game loop)**
-
-### Renderer::Begin(unsigned int layer = 0)
